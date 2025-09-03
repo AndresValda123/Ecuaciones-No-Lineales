@@ -101,4 +101,4 @@ python3 ecuaciones_no_lineales.py
 * Para métodos que requieren derivadas (Newton-Raphson), el programa verifica que la derivada no sea cero.
 * Para el método de Punto Fijo, el programa advierte si |g'(x)| ≥ 1, ya que puede no converger.
 
----
+---# Ecuaciones-No-Lineales
